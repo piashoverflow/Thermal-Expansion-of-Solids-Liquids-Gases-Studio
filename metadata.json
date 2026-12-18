@@ -1,0 +1,6 @@
+{
+  "name": "Thermal Expansion of Solids, Liquids & Gases Studio",
+  "description": "Interactive high-contrast thermal physics simulation studio exploring solid expansion (α, β, γ), bimetallic thermostats, railway track gaps, real vs apparent liquid expansion, and isobaric gas expansion with Charles's Law.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
